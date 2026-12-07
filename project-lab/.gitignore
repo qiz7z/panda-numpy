@@ -1,0 +1,13 @@
+# Notebook checkpoints, Python cache and project runtime
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+outputs/
+
+# Keep personal data and review notes local
+external500_old_vs_new.csv
+reports/*
+!reports/report_template.md
+
+# Review notebook outputs before any commit. Gitignore does not strip embedded outputs.

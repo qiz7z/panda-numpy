@@ -1,0 +1,24 @@
+# Private source data
+external500_old_vs_new.csv
+
+# Notebook checkpoints and Python environments
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Machine-specific settings and local credentials
+.vscode/
+.env
+.env.*
+!.env.example
+
+# Generated results, diagnostics, and private review notes
+project-lab/outputs/
+project-lab/reports/*
+!project-lab/reports/report_template.md
+
+# Keep downloaded data snapshots local; retain provenance and license files
+project-lab/data/raw/*.csv
+project-lab/data/raw/*.tsv

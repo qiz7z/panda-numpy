@@ -1,0 +1,32 @@
+[
+  {
+    "file": "chipotle.tsv",
+    "url": "https://raw.githubusercontent.com/justmarkham/DAT8/master/data/chipotle.tsv",
+    "bytes": 364975,
+    "sha256": "75ddc959e732e2fcfab9e689cdaada32bbe64296f1857c4aa7ee5a54abb6b1d3"
+  },
+  {
+    "file": "bikes.csv",
+    "url": "https://raw.githubusercontent.com/jvns/pandas-cookbook/master/cookbook/data/bikes.csv",
+    "bytes": 13807,
+    "sha256": "a828907a1359320554579f2144fb49120cf6a8c759afb292dcbfc6e58e38df59"
+  },
+  {
+    "file": "weather_2012.csv",
+    "url": "https://raw.githubusercontent.com/jvns/pandas-cookbook/master/cookbook/data/weather_2012.csv",
+    "bytes": 503772,
+    "sha256": "8491437e2ac2ab04398b1b24f3ade2bf5b696defb8bec5dee8689e0af5065c9a"
+  },
+  {
+    "file": "pandas_exercises_LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/guipsamora/pandas_exercises/master/LICENSE",
+    "bytes": 1515,
+    "sha256": "cd9b26413248e2a48b85ed1c6c5d1dd79afc35e5b3951cb25c250b5a15a48558"
+  },
+  {
+    "file": "pandas_cookbook_README.md",
+    "url": "https://raw.githubusercontent.com/jvns/pandas-cookbook/master/README.md",
+    "bytes": 6076,
+    "sha256": "f7ecf8b1cfe0fd18a50877bcbb1ef37deffee9505cc6e19aa9b4aed401e080b6"
+  }
+]

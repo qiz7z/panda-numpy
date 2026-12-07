@@ -1,0 +1,9 @@
+# Direct dependencies verified in the panda-numpy environment.
+# Transitive dependencies are resolved by pip; this is not a complete lockfile.
+pandas==3.1.2
+numpy==2.5.5
+jupyterlab==4.6.6
+ipykernel==7.4.0
+matplotlib==3.11.2
+nbformat==5.11.1
+nbclient==0.11.0
